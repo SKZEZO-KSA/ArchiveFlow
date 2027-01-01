@@ -1,0 +1,10 @@
+/build/
+/vendor/**/build/
+!/vendor/libarchive/build/
+!/vendor/libarchive/build/**
+*.o
+*.a
+*.elf
+*.self
+*.pkg
+__pycache__/
